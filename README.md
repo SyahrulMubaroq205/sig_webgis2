@@ -15,4 +15,4 @@ Migrasi membuat tabel statistik dan mengisi enam provinsi pertama kali. Halaman 
 
 Buka <http://127.0.0.1:8000/petaindonesia/petani_jawa/>. Halaman utama `/` juga mengarah ke peta.
 
-Peta memakai Leaflet dan tile OpenStreetMap dari internet. Indikator luas mengikuti nama kolom CSV, yaitu **luas panen padi (ha)**. Untuk mengubah statistik di kemudian hari, edit datanya melalui Django Admin atau database; GeoJSON tetap dipakai untuk bentuk batas wilayah.
+Peta memakai Leaflet dan tile OpenStreetMap dari internet. Indikator luas mengikuti nama kolom CSV, yaitu **luas panen padi (ha)**. Untuk mengubah statistik di kemudian hari, edit datanya melalui Django Admin atau database GeoJSON tetap dipakai untuk bentuk batas wilayah.
